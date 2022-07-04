@@ -12,6 +12,9 @@
     * [delete_row_table()](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m:-delete_row_table())
   * **SELECT**
     * [get_table_count()](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m:-get_table_count())
+    * [select_table_data()](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m:-select_table_data())
+    * [select_table_where_data()](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m:-select_table_where_data())
+    * [select_table_row_data()](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m:-select_table_row_data())
   * **INSERT**
     * [insert_row_table()](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m:-insert_row_table())
     * [insert_row_array_table()](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m:-insert_row_array_table())
