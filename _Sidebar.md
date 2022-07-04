@@ -1,4 +1,4 @@
-* [Home](https://github.com/dorew-site/dorew-site/wiki)
+[Home](https://github.com/dorew-site/dorew-site/wiki)
 * [Hàm cơ bản](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m-c%C6%A1-b%E1%BA%A3n)
 * [Xử lý biểu mẫu: GET và POST](https://github.com/dorew-site/dorew-site/wiki/X%E1%BB%AD-l%C3%BD-bi%E1%BB%83u-m%E1%BA%ABu:-GET-v%C3%A0-POST)
 * [Thao tác với CSDL](https://github.com/dorew-site/dorew-site/wiki/Thao-t%C3%A1c-v%E1%BB%9Bi-CSDL)
