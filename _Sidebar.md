@@ -2,8 +2,11 @@
 * [Hàm cơ bản](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m-c%C6%A1-b%E1%BA%A3n)
 * [Xử lý biểu mẫu: GET và POST](https://github.com/dorew-site/dorew-site/wiki/X%E1%BB%AD-l%C3%BD-bi%E1%BB%83u-m%E1%BA%ABu:-GET-v%C3%A0-POST)
 * [Thao tác với CSDL](https://github.com/dorew-site/dorew-site/wiki/Thao-t%C3%A1c-v%E1%BB%9Bi-CSDL)
-  * [create_table()](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m:-create_table())
-  * [create_table_with_column()](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m:-create_table_with_column())
-  * [drop_table()](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m:-drop_table())
-  * [get_table_count()](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m:-get_table_count())
+  * **CREATE**
+    * [create_table()](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m:-create_table())
+    * [create_table_with_column()](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m:-create_table_with_column())
+  * **DROP**
+    * [drop_table()](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m:-drop_table())
+  * **SELECT**
+    * [get_table_count()](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m:-get_table_count())
 * [Làm việc với Cookie](https://github.com/dorew-site/dorew-site/wiki/L%C3%A0m-vi%E1%BB%87c-v%E1%BB%9Bi-Cookie)
