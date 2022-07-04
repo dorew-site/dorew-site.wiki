@@ -1,0 +1,23 @@
+**Kiểm tra sự tồn tại của người dùng**
+
+- Tên cookie: **dorew**
+```php
+is_login()
+```
+
+**Xử lý cookie**
+
+- Lấy cookie
+```php
+get_cookie(name)
+```
+
+- Thêm cookie
+```php
+set_cookie(name, value)
+```
+
+- Xóa cookie
+```php
+delete_cookie(name)
+```
