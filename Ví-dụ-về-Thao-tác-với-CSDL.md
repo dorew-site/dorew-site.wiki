@@ -1,4 +1,4 @@
-Thấy vài bác không hiểu nên @Moleys làm bài này.
+Thấy vài bác không hiểu nên @dai làm bài này.
 Bác nào biết MySQL rồi nhìn là hiểu, cái này chế từ đó ra.
 
 Dai muốn tạo 1 cái chat,  mỗi chat có tên người đăng, bình luận, thời gian
