@@ -12,8 +12,7 @@
   * Thao tác, làm việc với cơ sở dữ liệu
 
 > **Hướng dẫn cài đặt**
-- Mã nguồn hoạt động tốt nhất khi sử dụng **xampp**.
-- Khuyến khích sử dụng PHP phiên bản từ 7.2+
+- Khuyến khích sử dụng PHP phiên bản từ 7.2+, hoạt động tốt nhất khi sử dụng **xampp**.
 - Tải zip và giải nén trên host.
 - Tạo cơ sở dữ liệu từ PhpMyAdmin, và bắt đầu cấu hình.
 
