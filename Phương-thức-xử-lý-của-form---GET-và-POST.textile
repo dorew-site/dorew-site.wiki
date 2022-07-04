@@ -1,0 +1,16 @@
+Đặt điều kiện cho sự hiển thị các kết quả trả về của form: 
+
+```php
+request_method()
+```
+
+**Phương thức:**
+
+- GET: 
+```php
+get_get(string)
+```
+- POST: 
+```php
+get_post(string)
+```
