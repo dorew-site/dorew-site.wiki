@@ -1,4 +1,4 @@
-Các hoạt động của hàm này giống với hàm [update_row_table](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m:-update_row_table()), nhưng hàm này cho phép cập nhật nhiều dữ liệu tương ứng với các cột cho trước.
+Cách hoạt động của hàm này giống với hàm [update_row_table](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m:-update_row_table()), nhưng hàm này cho phép cập nhật nhiều dữ liệu tương ứng với các cột cho trước.
 
 **Cú pháp:**
 ```php
