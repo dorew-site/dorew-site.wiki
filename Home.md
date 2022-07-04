@@ -25,7 +25,3 @@
 
 ![](https://i.imgur.com/AtS7IcD.png)
 ![](https://i.imgur.com/5lkuF4a.png)
-
-- Template mặc định: [Dorew | Code Upload file lên IPFS cho DorewSite](https://dorew.gq/forum/318/code-upload-file-len-ipfs-cho-dorewsite.html)
-
-![](https://i.imgur.com/JTt9yzB.png)
