@@ -14,5 +14,6 @@
     * [get_table_count()](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m:-get_table_count())
   * **INSERT**
     * [insert_row_table()](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m:-insert_row_table())
+    * [insert_row_array_table()](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m:-insert_row_array_table())
   * **UPDATE**
 * [Làm việc với Cookie](https://github.com/dorew-site/dorew-site/wiki/L%C3%A0m-vi%E1%BB%87c-v%E1%BB%9Bi-Cookie)
