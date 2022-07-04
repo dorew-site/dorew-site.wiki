@@ -1,0 +1,48 @@
+**Bộ lọc:**
+```php
+json_decode
+json_encode
+md5
+```
+
+**Hàm:**
+
+- Phân đoạn URI của URL: 
+```php
+get_uri_segments()
+```
+
+- Lấy IP của người dùng: 
+```php
+ip()
+```
+
+- Lấy UA của người dùng: 
+```php
+user_agent()
+```
+
+- ReWrite URL: 
+```php
+rwurl(uri)
+```
+
+- Chuyển hướng trang: 
+```php
+redirect(url)
+```
+
+- Lấy URL trang hiện tại: 
+```php
+current_url()
+```
+
+- Debug code: 
+```php
+debug(string)
+```
+
+- Giải mã HTML: 
+```php
+html_decode(string)
+```
