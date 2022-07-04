@@ -5,8 +5,11 @@
   * **CREATE**
     * [create_table()](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m:-create_table())
     * [create_table_with_column()](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m:-create_table_with_column())
+    * [create_column_table()](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m:-create_column_table())
   * **DROP**
     * [drop_table()](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m:-drop_table())
+    * [drop_column_table()](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m:-drop_column_table())
+    * [delete_row_table()](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m:-delete_row_table())
   * **SELECT**
     * [get_table_count()](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m:-get_table_count())
 * [Làm việc với Cookie](https://github.com/dorew-site/dorew-site/wiki/L%C3%A0m-vi%E1%BB%87c-v%E1%BB%9Bi-Cookie)
