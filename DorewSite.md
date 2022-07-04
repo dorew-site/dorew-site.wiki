@@ -1,6 +1,3 @@
-# DorewSite
-Xây dựng website với twig
-
 > **Cập nhật**
 * v0.2.0-RC1
   * **2022-05-09** v0.1.0
