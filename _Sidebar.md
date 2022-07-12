@@ -22,4 +22,5 @@
   * **UPDATE**
     * [update_row_table()](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m:-update_row_table())
     * [update_row_array_table()](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m:-update_row_array_table())
+    * [rename_table()](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m:-rename_table())
 * [Làm việc với Cookie](https://github.com/dorew-site/dorew-site/wiki/L%C3%A0m-vi%E1%BB%87c-v%E1%BB%9Bi-Cookie)
