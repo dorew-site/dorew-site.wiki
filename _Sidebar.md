@@ -1,4 +1,5 @@
 [Home](https://github.com/dorew-site/dorew-site/wiki)
+
 **FUNCTIONS**
 * [Hàm cơ bản](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m-c%C6%A1-b%E1%BA%A3n)
 * [Xử lý biểu mẫu: GET và POST](https://github.com/dorew-site/dorew-site/wiki/X%E1%BB%AD-l%C3%BD-bi%E1%BB%83u-m%E1%BA%ABu:-GET-v%C3%A0-POST)
@@ -25,6 +26,7 @@
     * [update_row_array_table()](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m:-update_row_array_table())
     * [rename_table()](https://github.com/dorew-site/dorew-site/wiki/H%C3%A0m:-rename_table())
 * [Làm việc với Cookie](https://github.com/dorew-site/dorew-site/wiki/L%C3%A0m-vi%E1%BB%87c-v%E1%BB%9Bi-Cookie)
+
 **TEMPLATES**
 * [Code Jekyll VF Lite](https://github.com/dorew-site/dorew-site.github.io/releases/tag/code-jekyll-vf-lite-cho-dorewsite)
 * [Code Upload file lên IPFS - Dai](https://github.com/dorew-site/dorew-site.github.io/releases/tag/code-upload-file-len-ipfs-cho-dorewsite)
