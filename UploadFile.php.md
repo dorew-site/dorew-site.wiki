@@ -17,7 +17,7 @@ class UploadFile extends \Twig\Extension\AbstractExtension
 
     function save_upload($post_name)
     {
-        $file = $_FILES['file'];
+        $file = $_FILES[$post_name];
         if (strtolower($_SERVER['REQUEST_METHOD']) == 'post') {
             $file_name = $file['name'];
             $file_tmp = $file['tmp_name'];
