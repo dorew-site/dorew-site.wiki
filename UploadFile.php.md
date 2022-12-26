@@ -28,7 +28,7 @@ class UploadFile extends \Twig\Extension\AbstractExtension
             } elseif ($file_size > $this->maxSizeAllow) {
                 return ['error' => true, 'result' => 'Tập tin quá lớn'];
             } else {
-                $file_name_new = $this->slug($file_name);
+                $file_name_new = date('U') . '_' . $this->slug($file_name);
                 $file_destination = $this->dir . '/' . $file_name_new;
                 if (move_uploaded_file($file_tmp, $file_destination)) {
                     return [
