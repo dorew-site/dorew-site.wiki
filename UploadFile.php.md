@@ -26,6 +26,7 @@ class UploadFile extends \Twig\Extension\AbstractExtension
             new \Twig\TwigFunction('upload_to_dir', [$this, 'upload_to_dir']),
             new \Twig\TwigFunction('upload_from', [$this, 'upload_from']),
             new \Twig\TwigFunction('view_file_from', [$this, 'view_file_from']),
+            new \Twig\TwigFunction('delete_file_from', [$this, 'delete_file_from']),
             new \Twig\TwigFunction('upload_maxSizeAllow', [$this, 'upload_maxSizeAllow']),
         ];
     }
@@ -35,6 +36,15 @@ class UploadFile extends \Twig\Extension\AbstractExtension
         return $this->maxSizeAllow;
     }
 
+    function delete_file_from($path = null) {
+        $file =  $_SERVER['DOCUMENT_ROOT'] . $path;
+        if (!$path || !file_exists($file)) {
+            return false;
+        } else {
+            unlink($file);
+            return true;
+        }
+    }
 
     function upload_to_dir($post_name = 'file', $dir = null)
     {
