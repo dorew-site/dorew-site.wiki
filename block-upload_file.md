@@ -1,4 +1,4 @@
-```html
+```twig
 {% block upload_file %}
 {#cũ: sử dụng gdrive,xtgem,ntf#}
 {#hiện tại: file-sys#}
