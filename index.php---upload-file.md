@@ -90,6 +90,8 @@ if (strpos($_SERVER['REQUEST_URI'], '/download/') !== false || strpos($_SERVER['
         exit('File không tồn tại!');
     }
     exit();
+} elseif (strpos($_SERVER['REQUEST_URI'], '/assets/system/upload/') !== false) {
+    exit('File không tồn tại!');
 }
 
 require_once BASEPATH . 'libs/core.php';
